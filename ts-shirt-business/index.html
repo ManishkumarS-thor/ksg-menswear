@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KSG Menswear — Oversized Tees, Polos, Hoodies, Sweatshirts &amp; Shirts</title>
+  <meta name="description" content="KSG Menswear crafts custom and plain menswear across 6 tee &amp; fleece categories plus VIP pure cotton &amp; polyester shirts." />
+  <link rel="icon" type="image/jpeg" href="assets/ksg-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Promotions">
+    <div class="container announcement-inner">
+      <p class="announcement-text">
+        <span class="badge-dot"></span>
+        <span>KSG MENSWEAR — PLAIN &amp; CUSTOM TEES, HOODIES &amp; SHIRTS</span>
+        <span class="divider-pipe">|</span>
+        <span>TAMIL NADU SHIPPING ₹70 · OTHER STATES ₹200</span>
+      </p>
+      <div class="currency-wrap">
+        <label for="currency-select" class="sr-only">Select Currency</label>
+        <select id="currency-select" class="currency-select" aria-label="Currency">
+          <option value="INR" selected>INR (₹)</option>
+          <option value="USD">USD ($)</option>
+          <option value="EUR">EUR (€)</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#top" class="brand-logo" aria-label="KSG Menswear Home">
+        <img src="assets/ksg-logo.jpg" alt="KSG Menswear Logo" class="brand-logo-img" />
+        <span class="brand-wordmark">KSG MENSWEAR</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <a href="#shop">Shop Collection</a>
+        <a href="#craft">Fabric Weights</a>
+        <a href="#custom-studio">Custom Studio</a>
+        <a href="#fit-finder">Size Finder</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="account-trigger" id="account-trigger-btn" aria-label="Account sign in or profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span id="header-account-label">Account</span>
+        </button>
+        <button class="account-trigger admin-trigger" id="admin-trigger-btn" aria-label="Admin login and orders dashboard">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span id="header-admin-label">Admin</span>
+        </button>
+        <button class="icon-btn" id="search-toggle-btn" aria-label="Search products">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button class="cart-trigger" id="cart-trigger-btn" aria-label="Open shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-label">Bag</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-drawer" id="search-drawer" hidden>
+      <div class="container search-drawer-inner">
+        <input type="search" id="search-input" class="search-input" placeholder="Search oversized, polo, hoodie, sweatshirt, acid wash, VIP cotton shirt..." autocomplete="off" />
+        <button class="btn-text" id="search-clear-btn">Clear</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-kicker">
+            <span class="mono-tag">KSG MENSWEAR / 6 TEE LINES + SHIRTS</span>
+          </div>
+          <h1 class="hero-title">
+            Built for Fit.<br />
+            <em>Custom</em> or Plain.
+          </h1>
+          <p class="hero-subtitle">
+            From 180 GSM round-necks and 250 GSM oversized tees to 320 GSM hoodies and VIP pure cotton shirts—order plain blanks or upload front &amp; back artwork with transparent rupee pricing.
+          </p>
+          <div class="hero-ctas">
+            <a href="#shop" class="btn btn-primary">Shop All Categories</a>
+            <a href="#custom-studio" class="btn btn-secondary">Customize Front &amp; Back</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-val">6 Tee Lines</span>
+              <span class="metric-label">180 to 320 GSM Knits</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">2 Shirt Lines</span>
+              <span class="metric-label">VIP Cotton &amp; Polyester</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">From ₹300</span>
+              <span class="metric-label">Plain &amp; Custom Options</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img src="assets/hero-tee.jpg" alt="Model wearing KSG Menswear 250 GSM premium oversized t-shirt in sunlit studio" />
+            <div class="hero-floating-card">
+              <div class="floating-meta">
+                <span class="mono-tag">FEATURED PIECE</span>
+                <strong>Oversized T-Shirt (Premium 250 GSM)</strong>
+                <span class="floating-price" data-base-inr="550">₹550</span>
+              </div>
+              <button class="btn btn-sm btn-primary quick-add-hero" data-product-id="ksg-oversized-premium">Quick Add (M)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fabric Weights Strip -->
+    <section class="fabric-strip" id="craft">
+      <div class="container">
+        <div class="section-header-inline">
+          <div>
+            <span class="mono-tag">01 / FABRIC WEIGHTS</span>
+            <h2>Every GSM. Plain or Customized.</h2>
+          </div>
+          <p class="section-lead">Select a fabric weight range to filter KSG Menswear’s catalog by structure and season.</p>
+        </div>
+
+        <div class="fabric-cards">
+          <button class="fabric-card" data-filter-gsm="light">
+            <div class="fabric-top">
+              <span class="mono-tag">160–180 GSM</span>
+              <span class="fabric-pill">Breathable</span>
+            </div>
+            <h3>Polo, Shirts &amp; Round Neck</h3>
+            <p>VIP pure cotton (160 GSM) &amp; polyester (180 GSM) shirts, polyester polos (180 GSM), and 180 GSM regular-fit tees.</p>
+            <span class="fabric-action">Filter 160–180 GSM &rarr;</span>
+          </button>
+
+          <button class="fabric-card" data-filter-gsm="mid">
+            <div class="fabric-top">
+              <span class="mono-tag">220–250 GSM</span>
+              <span class="fabric-pill accent">Bestseller</span>
+            </div>
+            <h3>Oversized, Acid Wash &amp; Cotton Polo</h3>
+            <p>Normal 240 GSM &amp; Premium 250 GSM oversized tees, acid-wash drops, 240 GSM cotton polos, and 220 GSM sweatshirts.</p>
+            <span class="fabric-action">Filter 220–250 GSM &rarr;</span>
+          </button>
+
+          <button class="fabric-card" data-filter-gsm="heavy">
+            <div class="fabric-top">
+              <span class="mono-tag">300–320 GSM</span>
+              <span class="fabric-pill">Heavy Fleece</span>
+            </div>
+            <h3>Sweatshirts &amp; Hoodies</h3>
+            <p>Premium 300 GSM sweatshirts and 300–320 GSM heavyweight hoodies engineered for structured warmth and clean prints.</p>
+            <span class="fabric-action">Filter 300–320 GSM &rarr;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section class="catalog-section" id="shop">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <span class="mono-tag">02 / KSG MENSWEAR CATALOG</span>
+            <h2>6 Tee Categories &amp; Shirts</h2>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Product categories">
+              <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">All</button>
+              <button class="tab-btn" data-category="oversized" role="tab" aria-selected="false">Oversized Tees</button>
+              <button class="tab-btn" data-category="polo" role="tab" aria-selected="false">Polo Tees</button>
+              <button class="tab-btn" data-category="sweatshirt" role="tab" aria-selected="false">Sweatshirts</button>
+              <button class="tab-btn" data-category="hoodie" role="tab" aria-selected="false">Hoodies</button>
+              <button class="tab-btn" data-category="acid-wash" role="tab" aria-selected="false">Acid Wash</button>
+              <button class="tab-btn" data-category="round-neck" role="tab" aria-selected="false">Round Neck</button>
+              <button class="tab-btn" data-category="shirt" role="tab" aria-selected="false">Shirts</button>
+            </div>
+
+            <div class="sort-wrap">
+              <label for="sort-select" class="sr-only">Sort products</label>
+              <select id="sort-select" class="sort-select">
+                <option value="featured">Sort: Category Order</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="gsm-desc">Weight: Heaviest First</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div id="active-filter-bar" class="active-filter-bar" hidden>
+          <span id="active-filter-text"></span>
+          <button id="reset-filters-btn" class="btn-text">Reset all filters</button>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Tees & Shirt Studio -->
+    <section class="custom-studio" id="custom-studio">
+      <div class="container custom-grid">
+        <div class="custom-info">
+          <span class="mono-tag">03 / KSG CUSTOM APPAREL STUDIO</span>
+          <h2>Upload Front &amp; Back Artwork. Preview Live.</h2>
+          <p>
+            Select any of our 6 tee categories or VIP cotton / polyester shirts, upload your artwork for both the <strong>front side</strong> and <strong>back side</strong>, and order at fixed KSG Menswear pricing.
+          </p>
+          <ul class="feature-checklist">
+            <li>Upload separate PNG/JPG/SVG images for Front &amp; Back</li>
+            <li>Front placement: Center or Left · Back placement: Center</li>
+            <li>Printed exclusively with high-definition DTF Printing</li>
+            <li>Shipping: ₹70 within Tamil Nadu · ₹200 outside Tamil Nadu</li>
+          </ul>
+
+          <!-- DTF Printing Info Box -->
+          <div class="dtf-info-box">
+            <div class="dtf-info-head">
+              <span class="mono-tag">PRINT TECHNOLOGY</span>
+              <strong>What is DTF (Direct-to-Film) Printing?</strong>
+            </div>
+            <p>
+              DTF printing transfers crisp, full-color artwork onto a specialized film and heat-presses it directly into cotton, fleece, and polyester fibers. It delivers razor-sharp gradients, vibrant opacity on dark garments, high stretch resistance, and long-lasting wash durability without cracking or peeling.
+            </p>
+          </div>
+
+          <!-- Live Front & Back T-Shirt Mockup Stage -->
+          <div class="custom-mockup-stage" aria-label="Live Front and Back Artwork Preview">
+            <div class="mockup-panel">
+              <div class="mockup-panel-head">
+                <span class="mono-tag">FRONT SIDE</span>
+                <span class="mockup-status" id="front-status-pill">No artwork</span>
+              </div>
+              <div class="tee-canvas" id="tee-preview-front" style="--tee-color: #262729;">
+                <svg class="tee-silhouette" viewBox="0 0 260 290" aria-hidden="true">
+                  <path d="M84 22 C96 42, 164 42, 176 22 L222 44 L248 104 L208 122 L194 90 L194 268 L66 268 L66 90 L52 122 L12 104 L38 44 Z" fill="var(--tee-color)" stroke="rgba(255,255,255,0.22)" stroke-width="2" />
+                  <path d="M84 22 C98 48, 162 48, 176 22" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="5" stroke-linecap="round" />
+                </svg>
+                <div class="print-zone print-zone-front pos-center" id="front-print-zone">
+                  <img id="front-artwork-img" alt="Front artwork preview" hidden />
+                  <span class="print-placeholder" id="front-placeholder">Front Print Area</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mockup-panel">
+              <div class="mockup-panel-head">
+                <span class="mono-tag">BACK SIDE</span>
+                <span class="mockup-status" id="back-status-pill">No artwork</span>
+              </div>
+              <div class="tee-canvas" id="tee-preview-back" style="--tee-color: #262729;">
+                <svg class="tee-silhouette" viewBox="0 0 260 290" aria-hidden="true">
+                  <path d="M84 22 C102 32, 158 32, 176 22 L222 44 L248 104 L208 122 L194 90 L194 268 L66 268 L66 90 L52 122 L12 104 L38 44 Z" fill="var(--tee-color)" stroke="rgba(255,255,255,0.22)" stroke-width="2" />
+                  <path d="M84 22 C102 33, 158 33, 176 22" fill="none" stroke="rgba(255,255,255,0.26)" stroke-width="4" stroke-linecap="round" />
+                </svg>
+                <div class="print-zone print-zone-back pos-full" id="back-print-zone">
+                  <img id="back-artwork-img" alt="Back artwork preview" hidden />
+                  <span class="print-placeholder" id="back-placeholder">Back Print Area</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="custom-calculator-card">
+          <div class="calc-header">
+            <h3>KSG Custom Order Studio</h3>
+            <span class="mono-tag">INR PRICING</span>
+          </div>
+
+          <form id="bulk-quote-form" class="bulk-form">
+            <div class="form-row">
+              <div class="label-split">
+                <label>Garment Color</label>
+                <span class="mono-tag" id="custom-color-label">Washed Charcoal</span>
+              </div>
+              <div class="swatch-row" id="custom-color-swatches">
+                <button type="button" class="swatch-btn active" data-custom-color="#262729" data-color-name="Washed Charcoal" style="background:#262729" title="Washed Charcoal"></button>
+                <button type="button" class="swatch-btn" data-custom-color="#ebe4d5" data-color-name="Vintage Cream" style="background:#ebe4d5" title="Vintage Cream"></button>
+                <button type="button" class="swatch-btn" data-custom-color="#7c8b76" data-color-name="Muted Sage" style="background:#7c8b76" title="Muted Sage"></button>
+                <button type="button" class="swatch-btn" data-custom-color="#c84b31" data-color-name="Burnished Terracotta" style="background:#c84b31" title="Burnished Terracotta"></button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="bulk-blank">Select Product &amp; GSM</label>
+              <select id="bulk-blank">
+                <!-- Populated dynamically from KSG Menswear catalog in app.js -->
+              </select>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label for="custom-order-mode">Order Type</label>
+                <select id="custom-order-mode">
+                  <option value="customized" selected>Customized (With Print)</option>
+                  <option value="plain">Without Customized (Plain)</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="bulk-method">Print Technique</label>
+                <select id="bulk-method">
+                  <option value="dtf" selected>DTF Printing (Direct-to-Film)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Front & Back Image Uploaders (No image size controls) -->
+            <div class="upload-dual-grid" id="custom-upload-section">
+              <div class="upload-box" id="front-upload-box">
+                <div class="upload-box-head">
+                  <strong>Front Side Image</strong>
+                  <button type="button" class="btn-text clear-art-btn" id="clear-front-btn" hidden>Remove</button>
+                </div>
+                <label class="upload-dropzone" for="upload-front-input">
+                  <input type="file" id="upload-front-input" accept="image/png,image/jpeg,image/webp,image/svg+xml" class="sr-only" />
+                  <span class="upload-prompt" id="front-upload-label">Click or drop front image</span>
+                </label>
+                <div class="art-controls" id="front-art-controls" hidden>
+                  <select id="front-pos-select" aria-label="Front print placement">
+                    <option value="center">Center</option>
+                    <option value="left-chest">Left</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="upload-box" id="back-upload-box">
+                <div class="upload-box-head">
+                  <strong>Back Side Image</strong>
+                  <button type="button" class="btn-text clear-art-btn" id="clear-back-btn" hidden>Remove</button>
+                </div>
+                <label class="upload-dropzone" for="upload-back-input">
+                  <input type="file" id="upload-back-input" accept="image/png,image/jpeg,image/webp,image/svg+xml" class="sr-only" />
+                  <span class="upload-prompt" id="back-upload-label">Click or drop back image</span>
+                </label>
+                <div class="art-controls" id="back-art-controls" hidden>
+                  <select id="back-pos-select" aria-label="Back print placement">
+                    <option value="center" selected>Center</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label for="custom-size-select">Garment Size</label>
+                <select id="custom-size-select">
+                  <option value="XS">XS</option>
+                  <option value="S">S</option>
+                  <option value="M" selected>M</option>
+                  <option value="L">L</option>
+                  <option value="XL">XL</option>
+                  <option value="XXL">XXL</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <div class="label-split">
+                  <label for="bulk-qty">Quantity</label>
+                  <span class="mono-tag" id="bulk-qty-display">1 pc</span>
+                </div>
+                <input type="range" id="bulk-qty" min="1" max="500" step="1" value="1" />
+                <div class="range-marks">
+                  <span>1</span><span>50</span><span>250</span><span>500+</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="quote-summary-box">
+              <div>
+                <span class="quote-caption">Unit Price (<span id="print-sides-label">Customized</span>)</span>
+                <strong class="quote-unit" id="quote-unit-price">₹650</strong>
+                <span class="quote-discount" id="quote-discount-badge">Single Custom Piece</span>
+              </div>
+              <div class="quote-total-col">
+                <span class="quote-caption">Estimated Total</span>
+                <strong class="quote-total" id="quote-total-price">₹650</strong>
+              </div>
+            </div>
+
+            <div class="custom-cta-stack">
+              <button type="button" class="btn btn-primary btn-full" id="add-custom-to-bag-btn">
+                Add Custom Order to Bag
+              </button>
+              <div class="form-row-inline">
+                <input type="email" id="bulk-email" placeholder="Email for bulk mockup &amp; invoice" required />
+                <button type="submit" class="btn btn-secondary">Request Quote</button>
+              </div>
+            </div>
+            <p class="form-feedback" id="bulk-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Fit Finder -->
+    <section class="fit-finder-section" id="fit-finder">
+      <div class="container fit-grid">
+        <div class="fit-card">
+          <span class="mono-tag">04 / INTERACTIVE FIT FINDER</span>
+          <h2>Dial in your exact drape.</h2>
+          <p>Tell us your height, weight, and preferred silhouette—we’ll recommend your ideal KSG Menswear size in seconds.</p>
+
+          <div class="fit-controls">
+            <div class="form-row">
+              <div class="label-split">
+                <label for="fit-height">Height (cm)</label>
+                <span class="mono-tag" id="fit-height-val">175 cm (5'9")</span>
+              </div>
+              <input type="range" id="fit-height" min="152" max="200" value="175" />
+            </div>
+
+            <div class="form-row">
+              <div class="label-split">
+                <label for="fit-weight">Weight (kg)</label>
+                <span class="mono-tag" id="fit-weight-val">72 kg (159 lbs)</span>
+              </div>
+              <input type="range" id="fit-weight" min="45" max="125" value="72" />
+            </div>
+
+            <div class="form-row">
+              <label>Preferred Silhouette</label>
+              <div class="fit-style-pills" id="fit-style-pills">
+                <button type="button" class="pill-choice" data-fit="tailored">Regular / Shirt Fit</button>
+                <button type="button" class="pill-choice active" data-fit="boxy">Oversized Boxy</button>
+                <button type="button" class="pill-choice" data-fit="oversized">Relaxed Hoodie / Drop</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fit-result-panel">
+          <span class="mono-tag">RECOMMENDED SIZE</span>
+          <div class="recommended-size-badge" id="recommended-size">M</div>
+          <p class="recommended-note" id="recommended-note">
+            Balanced drop-shoulder drape with ~22.5" chest width and 27.5" body length.
+          </p>
+          <div class="measurement-mini-table">
+            <div><span>Chest (Pit-to-Pit)</span><strong id="rec-chest">22.5"</strong></div>
+            <div><span>Length</span><strong id="rec-length">27.5"</strong></div>
+            <div><span>Shoulder Drop</span><strong id="rec-shoulder">21.0"</strong></div>
+          </div>
+          <a href="#shop" class="btn btn-secondary" id="shop-rec-size-btn">Shop Size <span id="rec-size-btn-label">M</span> Items</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews (Starts at 0; Users can submit reviews) -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header-inline">
+          <div>
+            <span class="mono-tag">05 / CUSTOMER REVIEWS</span>
+            <h2>Share your KSG Menswear feedback.</h2>
+          </div>
+          <div class="rating-pill" id="reviews-summary-pill">
+            <strong id="avg-rating-display">0.0 / 5.0</strong>
+            <span id="review-count-display">from 0 reviews</span>
+          </div>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="reviews-grid" id="reviews-grid">
+            <!-- Populated dynamically from user reviews -->
+          </div>
+
+          <form id="review-form" class="review-submit-card">
+            <h3>Write a Review</h3>
+            <div class="form-row">
+              <label for="rev-name">Your Name</label>
+              <input type="text" id="rev-name" required placeholder="e.g., Karthik S." />
+            </div>
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label for="rev-rating">Rating</label>
+                <select id="rev-rating">
+                  <option value="5" selected>5 ★ — Excellent</option>
+                  <option value="4">4 ★ — Great</option>
+                  <option value="3">3 ★ — Good</option>
+                  <option value="2">2 ★ — Fair</option>
+                  <option value="1">1 ★ — Poor</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="rev-product">Item Purchased</label>
+                <select id="rev-product">
+                  <!-- Populated dynamically in app.js -->
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="rev-comment">Your Review</label>
+              <textarea id="rev-comment" rows="3" required placeholder="Share how the GSM fabric, fit, and DTF print turned out..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Submit Review</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo footer-logo">
+          <img src="assets/ksg-logo.jpg" alt="KSG Menswear Logo" class="brand-logo-img footer-logo-img" />
+          <span class="brand-wordmark">KSG MENSWEAR</span>
+        </a>
+        <p>KSG Menswear — oversized tees, polos, sweatshirts, hoodies, acid wash, round-neck tees, and VIP cotton &amp; polyester shirts.</p>
+        <p class="mono-tag">EMAIL: <a href="mailto:ksgmenswear@gmail.com" style="text-decoration:underline;">ksgmenswear@gmail.com</a> · MON–SAT 10AM–7PM</p>
+      </div>
+
+      <div>
+        <h4>Tee Categories</h4>
+        <ul>
+          <li><a href="#shop">Oversized &amp; Acid Wash</a></li>
+          <li><a href="#shop">Polo &amp; Round Neck</a></li>
+          <li><a href="#shop">Sweatshirts &amp; Hoodies</a></li>
+          <li><a href="#shop">VIP Cotton &amp; Polyester Shirts</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Custom Orders</h4>
+        <ul>
+          <li><a href="#custom-studio">Front &amp; Back Artwork Upload</a></li>
+          <li><a href="#custom-studio">Customized vs. Plain Pricing</a></li>
+          <li><a href="#fit-finder">Size &amp; Fit Finder</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Shipping &amp; Care</h4>
+        <ul>
+          <li>Within Tamil Nadu: ₹70 flat shipping</li>
+          <li>Outside Tamil Nadu: ₹200 flat shipping</li>
+          <li>DTF cold wash inside-out, hang dry</li>
+          <li>Bulk &amp; corporate invoicing</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 KSG Menswear. All rights reserved.</span>
+      <span>Built for everyday menswear &amp; custom drops. · <button type="button" class="btn-text" id="footer-admin-link" style="padding:0; font-size:inherit; text-decoration:underline;">Admin Login</button></span>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="product-modal" hidden aria-hidden="true">
+    <div class="modal-dialog product-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close product details">&times;</button>
+      <div class="modal-body-grid" id="modal-body-content">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <aside class="cart-drawer-backdrop" id="cart-backdrop" hidden aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+      <div class="cart-drawer-header">
+        <h2 id="cart-drawer-title">Your Bag (<span id="drawer-count">0</span>)</h2>
+        <button class="modal-close" id="cart-close-btn" aria-label="Close bag">&times;</button>
+      </div>
+
+      <div class="shipping-progress-wrap">
+        <div class="label-split" style="margin-bottom:6px;">
+          <label for="bag-shipping-region" style="font-size:0.8rem; font-weight:600;">Delivery Region</label>
+          <span class="mono-tag" id="bag-shipping-note">TN ₹70 · Other ₹200</span>
+        </div>
+        <select id="bag-shipping-region" class="bag-region-select" aria-label="Select delivery region">
+          <option value="TN" selected>Within Tamil Nadu (₹70)</option>
+          <option value="OTHER">Outside Tamil Nadu (₹200)</option>
+        </select>
+      </div>
+
+      <div class="cart-items-list" id="cart-items-list">
+        <!-- Rendered by app.js -->
+      </div>
+
+      <div class="cart-drawer-footer" id="cart-drawer-footer">
+        <div class="cart-totals">
+          <div class="total-row"><span>Subtotal</span><span id="cart-subtotal">₹0</span></div>
+          <div class="total-row"><span>Shipping</span><span id="cart-shipping">Calculated</span></div>
+          <div class="total-row grand-total"><span>Total</span><strong id="cart-total">₹0</strong></div>
+        </div>
+
+        <button class="btn btn-primary btn-full" id="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkout-modal" hidden aria-hidden="true">
+    <div class="modal-dialog checkout-dialog" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+      <button class="modal-close" id="checkout-close-btn" aria-label="Close checkout">&times;</button>
+      <div id="checkout-content">
+        <span class="mono-tag">KSG MENSWEAR CHECKOUT</span>
+        <h2 id="checkout-title">Complete Your Order</h2>
+        <form id="checkout-form" class="checkout-form">
+          <div class="form-row">
+            <label for="chk-name">Full Name</label>
+            <input type="text" id="chk-name" required placeholder="Rohan Sharma" />
+          </div>
+          <div class="form-row">
+            <label for="chk-email">Email for Tracking</label>
+            <input type="email" id="chk-email" required placeholder="rohan@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="chk-address">Shipping Address</label>
+            <input type="text" id="chk-address" required placeholder="42 MG Road, Indiranagar" />
+          </div>
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="chk-city">City</label>
+              <input type="text" id="chk-city" required placeholder="Chennai / Coimbatore / Bengaluru" />
+            </div>
+            <div class="form-row">
+              <label for="chk-postal">PIN / Postal Code</label>
+              <input type="text" id="chk-postal" required placeholder="600001" />
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="chk-state">Delivery State / Shipping Rate</label>
+            <select id="chk-state">
+              <option value="TN">Tamil Nadu (₹70 Shipping)</option>
+              <option value="OTHER">Other State / Outside Tamil Nadu (₹200 Shipping)</option>
+            </select>
+          </div>
+          <div class="checkout-order-summary">
+            <span>Shipping (<span id="checkout-ship-label">Tamil Nadu</span>)</span>
+            <strong id="checkout-ship-display">₹70</strong>
+          </div>
+          <div class="checkout-order-summary">
+            <span>Order Total</span>
+            <strong id="checkout-total-display">₹0</strong>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Place Order</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Account / Sign In / Register / Forgot Password OTP Modal -->
+  <div class="modal-backdrop" id="account-modal" hidden aria-hidden="true">
+    <div class="modal-dialog checkout-dialog" role="dialog" aria-modal="true" aria-labelledby="account-modal-title">
+      <button class="modal-close" id="account-close-btn" aria-label="Close account modal">&times;</button>
+
+      <!-- Logged-out View -->
+      <div id="auth-guest-view">
+        <span class="mono-tag">KSG MENSWEAR ACCOUNT</span>
+        <h2 id="account-modal-title" style="margin:6px 0 14px;">Sign In or Create Account</h2>
+
+        <div class="auth-tabs" id="auth-tabs">
+          <button type="button" class="tab-btn active" data-auth-tab="login">Sign In</button>
+          <button type="button" class="tab-btn" data-auth-tab="register">Create Account</button>
+        </div>
+
+        <!-- Sign In Form -->
+        <form id="auth-login-form" class="checkout-form">
+          <div class="form-row">
+            <label for="login-identifier">Username or Email Address</label>
+            <input type="text" id="login-identifier" required placeholder="username or you@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" required placeholder="Enter your password" />
+          </div>
+          <div style="display:flex; justify-content:flex-end;">
+            <button type="button" class="btn-text" id="open-forgot-btn" style="padding:0;">Forgot Password? Reset via Email OTP</button>
+          </div>
+          <p class="form-feedback" id="login-feedback" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+        </form>
+
+        <!-- Register Form -->
+        <form id="auth-register-form" class="checkout-form" hidden>
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="reg-name">Full Name</label>
+              <input type="text" id="reg-name" required placeholder="Karthik S." />
+            </div>
+            <div class="form-row">
+              <label for="reg-username">Username</label>
+              <input type="text" id="reg-username" required placeholder="karthik_ksg" />
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="reg-email">Email Address</label>
+            <input type="email" id="reg-email" required placeholder="karthik@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="reg-address">Delivery Address</label>
+            <input type="text" id="reg-address" required placeholder="12 Anna Salai, T. Nagar" />
+          </div>
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="reg-city">City</label>
+              <input type="text" id="reg-city" required placeholder="Chennai" />
+            </div>
+            <div class="form-row">
+              <label for="reg-state">State</label>
+              <select id="reg-state">
+                <option value="TN">Tamil Nadu (₹70 Shipping)</option>
+                <option value="OTHER">Outside Tamil Nadu (₹200 Shipping)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="reg-password">Set Password</label>
+            <input type="password" id="reg-password" required minlength="6" placeholder="Minimum 6 characters" />
+          </div>
+          <p class="form-feedback" id="register-feedback" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+        </form>
+
+        <!-- Forgot Password + Email OTP Flow -->
+        <div id="auth-forgot-flow" hidden>
+          <div style="margin:12px 0;">
+            <button type="button" class="btn-text" id="back-to-login-btn" style="padding:0;">&larr; Back to Sign In</button>
+          </div>
+          <form id="otp-request-form" class="checkout-form">
+            <div class="form-row">
+              <label for="forgot-email">Registered Email Address</label>
+              <input type="email" id="forgot-email" required placeholder="Enter your account email" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send OTP to Email</button>
+          </form>
+
+          <div id="otp-simulated-inbox" class="otp-inbox-banner" hidden></div>
+
+          <form id="otp-verify-form" class="checkout-form" hidden>
+            <div class="form-row">
+              <label for="otp-code-input">6-Digit Email OTP</label>
+              <input type="text" id="otp-code-input" required maxlength="6" placeholder="Enter 6-digit OTP" />
+            </div>
+            <div class="form-row">
+              <label for="otp-new-password">New Password</label>
+              <input type="password" id="otp-new-password" required minlength="6" placeholder="Minimum 6 characters" />
+            </div>
+            <div class="form-row">
+              <label for="otp-confirm-password">Confirm New Password</label>
+              <input type="password" id="otp-confirm-password" required minlength="6" placeholder="Re-enter new password" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Verify OTP &amp; Change Password</button>
+          </form>
+          <p class="form-feedback" id="forgot-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <!-- Signed-in Profile View -->
+      <div id="auth-profile-view" hidden>
+        <span class="mono-tag">SIGNED IN AS <strong id="profile-username-badge">@user</strong></span>
+        <h2 style="margin:6px 0 12px;" id="profile-name-heading">Account Details</h2>
+        <form id="profile-update-form" class="checkout-form">
+          <div class="form-row">
+            <label for="prof-email">Email Address</label>
+            <input type="email" id="prof-email" required />
+          </div>
+          <div class="form-row">
+            <label for="prof-address">Saved Delivery Address</label>
+            <input type="text" id="prof-address" required />
+          </div>
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="prof-city">City</label>
+              <input type="text" id="prof-city" required />
+            </div>
+            <div class="form-row">
+              <label for="prof-state">State</label>
+              <select id="prof-state">
+                <option value="TN">Tamil Nadu (₹70 Shipping)</option>
+                <option value="OTHER">Outside Tamil Nadu (₹200 Shipping)</option>
+              </select>
+            </div>
+          </div>
+          <p class="form-feedback" id="profile-feedback" role="status" aria-live="polite"></p>
+          <div class="form-grid-2">
+            <button type="submit" class="btn btn-primary">Save Address</button>
+            <button type="button" class="btn btn-secondary" id="logout-btn">Sign Out</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Modal (Strictly Admin-Only Orders & Custom Artwork Dashboard) -->
+  <div class="modal-backdrop" id="admin-modal" hidden aria-hidden="true">
+    <div class="modal-dialog admin-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+      <button class="modal-close" id="admin-close-btn" aria-label="Close admin panel">&times;</button>
+
+      <!-- Admin Login View -->
+      <div id="admin-login-view">
+        <span class="mono-tag">RESTRICTED · ADMIN ONLY</span>
+        <h2 id="admin-modal-title" style="margin:6px 0 8px;">KSG Menswear Admin Login</h2>
+        <p style="margin:0 0 14px; font-size:0.88rem; color:var(--ink-muted);">
+          Only the store administrator can view customer orders, delivery details, and custom DTF artwork.
+        </p>
+        <form id="admin-login-form" class="checkout-form">
+          <div class="form-row">
+            <label for="admin-username-input">Admin Username</label>
+            <input type="text" id="admin-username-input" required placeholder="kannan" autocomplete="username" />
+          </div>
+          <div class="form-row">
+            <label for="admin-password-input">Admin Password</label>
+            <input type="password" id="admin-password-input" required placeholder="Enter admin password" autocomplete="current-password" />
+          </div>
+          <p class="form-feedback" id="admin-login-feedback" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary btn-full">Sign In as Admin</button>
+        </form>
+      </div>
+
+      <!-- Admin Orders Dashboard View -->
+      <div id="admin-dashboard-view" hidden>
+        <div class="admin-dash-header">
+          <div>
+            <span class="mono-tag" style="color:var(--forest);">ADMIN VERIFIED · @<span id="admin-user-badge">kannan</span></span>
+            <h2 style="margin:4px 0 0;">Orders &amp; Custom Print Queue</h2>
+          </div>
+          <div class="admin-dash-actions">
+            <button type="button" class="btn btn-secondary" id="admin-refresh-btn">Refresh</button>
+            <button type="button" class="btn btn-secondary" id="admin-logout-btn">Sign Out</button>
+          </div>
+        </div>
+
+        <div class="admin-kpi-grid" id="admin-kpi-grid">
+          <div class="admin-kpi-card">
+            <span class="mono-tag">TOTAL ORDERS</span>
+            <strong id="admin-kpi-orders">0</strong>
+          </div>
+          <div class="admin-kpi-card">
+            <span class="mono-tag">TOTAL REVENUE</span>
+            <strong id="admin-kpi-revenue">₹0</strong>
+          </div>
+          <div class="admin-kpi-card">
+            <span class="mono-tag">CUSTOM DTF ITEMS</span>
+            <strong id="admin-kpi-custom">0</strong>
+          </div>
+          <div class="admin-kpi-card">
+            <span class="mono-tag">BULK QUOTES</span>
+            <strong id="admin-kpi-quotes">0</strong>
+          </div>
+        </div>
+
+        <div class="admin-toolbar">
+          <div class="auth-tabs" id="admin-view-tabs" style="margin-bottom:0;">
+            <button type="button" class="tab-btn active" data-admin-tab="orders">Orders</button>
+            <button type="button" class="tab-btn" data-admin-tab="quotes">Bulk Quotes</button>
+          </div>
+          <div class="admin-filters">
+            <input type="search" id="admin-search-input" class="search-input" placeholder="Search order #, customer, email, product..." />
+            <select id="admin-status-filter" aria-label="Filter orders by status">
+              <option value="all">All Statuses</option>
+              <option value="confirmed">Confirmed</option>
+              <option value="processing">Processing</option>
+              <option value="shipped">Shipped</option>
+              <option value="delivered">Delivered</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="admin-orders-list" class="admin-orders-list"></div>
+        <div id="admin-quotes-list" class="admin-orders-list" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>

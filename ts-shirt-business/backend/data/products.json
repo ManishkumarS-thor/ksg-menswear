@@ -1,0 +1,296 @@
+[
+  {
+    "id": "ksg-oversized-premium",
+    "title": "Oversized T-Shirt (Premium 250 GSM)",
+    "category": "oversized",
+    "categoryLabel": "Oversized T-Shirt",
+    "gsm": 250,
+    "gsmLabel": "250 GSM",
+    "gsmBand": "mid",
+    "plainInr": 550,
+    "customInr": 650,
+    "plainOnly": false,
+    "badge": "250 GSM",
+    "badgeTone": "accent",
+    "fit": "Drop-shoulder oversized cut · 250 GSM combed cotton",
+    "description": "KSG Menswear flagship 250 GSM heavyweight oversized tee with thick ribbed neck. Available plain (₹550) or DTF customized (₹650).",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Washed Charcoal", "hex": "#262729", "img": "assets/tee-charcoal.jpg" },
+      { "name": "Vintage Cream", "hex": "#ebe4d5", "img": "assets/tee-cream.jpg" },
+      { "name": "Muted Sage", "hex": "#7c8b76", "img": "assets/tee-sage.jpg" },
+      { "name": "Burnished Terracotta", "hex": "#c84b31", "img": "assets/tee-terracotta.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-oversized-normal",
+    "title": "Oversized T-Shirt (Normal 240 GSM)",
+    "category": "oversized",
+    "categoryLabel": "Oversized T-Shirt",
+    "gsm": 240,
+    "gsmLabel": "240 GSM",
+    "gsmBand": "mid",
+    "plainInr": 350,
+    "customInr": 500,
+    "plainOnly": false,
+    "badge": "240 GSM",
+    "badgeTone": "dark",
+    "fit": "Relaxed oversized fit · 240 GSM cotton jersey",
+    "description": "Everyday 240 GSM oversized t-shirt built for value and daily rotation. ₹350 without customization, ₹500 with DTF custom print.",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Vintage Cream", "hex": "#ebe4d5", "img": "assets/tee-cream.jpg" },
+      { "name": "Washed Charcoal", "hex": "#262729", "img": "assets/tee-charcoal.jpg" },
+      { "name": "Muted Sage", "hex": "#7c8b76", "img": "assets/tee-sage.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-oversized-plain",
+    "title": "Plain Oversized T-Shirt (240 GSM)",
+    "category": "oversized",
+    "categoryLabel": "Oversized T-Shirt",
+    "gsm": 240,
+    "gsmLabel": "240 GSM",
+    "gsmBand": "mid",
+    "plainInr": 450,
+    "customInr": 500,
+    "plainOnly": true,
+    "badge": "240 GSM",
+    "badgeTone": "dark",
+    "fit": "Clean solid-color oversized cut · 240 GSM",
+    "description": "Solid-dyed Plain Oversized T-Shirt (240 GSM) finished cleanly with zero prints at ₹450.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Muted Sage", "hex": "#7c8b76", "img": "assets/tee-sage.jpg" },
+      { "name": "Burnished Terracotta", "hex": "#c84b31", "img": "assets/tee-terracotta.jpg" },
+      { "name": "Washed Charcoal", "hex": "#262729", "img": "assets/tee-charcoal.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-polo-cotton",
+    "title": "Polo T-Shirt (Cotton 240 GSM)",
+    "category": "polo",
+    "categoryLabel": "Polo T-Shirt",
+    "gsm": 240,
+    "gsmLabel": "240 GSM",
+    "gsmBand": "mid",
+    "plainInr": 400,
+    "customInr": 500,
+    "plainOnly": false,
+    "badge": "240 GSM",
+    "badgeTone": "accent",
+    "fit": "Structured collar & 2-button placket · 240 GSM cotton",
+    "description": "Breathable 240 GSM cotton piqué polo tee ideal for smart-casual wear and DTF branding. ₹400 plain, ₹500 customized.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Forest Charcoal", "hex": "#24382f", "img": "assets/polo-tee.jpg" },
+      { "name": "Vintage Cream", "hex": "#ebe4d5", "img": "assets/tee-cream.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-polo-poly-premium",
+    "title": "Polo T-Shirt (Polyester Premium 180 GSM)",
+    "category": "polo",
+    "categoryLabel": "Polo T-Shirt",
+    "gsm": 180,
+    "gsmLabel": "180 GSM",
+    "gsmBand": "light",
+    "plainInr": 400,
+    "customInr": 500,
+    "plainOnly": false,
+    "badge": "180 GSM",
+    "badgeTone": "dark",
+    "fit": "Moisture-wicking athletic collar · 180 GSM polyester",
+    "description": "Premium 180 GSM quick-dry polyester polo built for active teams and corporate uniforms. ₹400 plain, ₹500 DTF customized.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Slate Navy", "hex": "#293545", "img": "assets/polo-tee.jpg" },
+      { "name": "Washed Charcoal", "hex": "#262729", "img": "assets/tee-charcoal.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-polo-poly-normal",
+    "title": "Polo T-Shirt (Polyester Normal 180 GSM)",
+    "category": "polo",
+    "categoryLabel": "Polo T-Shirt",
+    "gsm": 180,
+    "gsmLabel": "180 GSM",
+    "gsmBand": "light",
+    "plainInr": 380,
+    "customInr": 450,
+    "plainOnly": false,
+    "badge": "180 GSM",
+    "badgeTone": "dark",
+    "fit": "Lightweight daily polo cut · 180 GSM polyester",
+    "description": "Lightweight 180 GSM polyester polo for bulk events and daily uniforms. ₹380 without customization, ₹450 customized.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Washed Charcoal", "hex": "#262729", "img": "assets/polo-tee.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-sweatshirt-premium",
+    "title": "Sweatshirt (Premium 300 GSM)",
+    "category": "sweatshirt",
+    "categoryLabel": "Sweatshirt",
+    "gsm": 300,
+    "gsmLabel": "300 GSM",
+    "gsmBand": "heavy",
+    "plainInr": 500,
+    "customInr": 600,
+    "plainOnly": false,
+    "badge": "300 GSM",
+    "badgeTone": "accent",
+    "fit": "Heavyweight fleece crewneck · 300 GSM",
+    "description": "Plush 300 GSM winter fleece crewneck sweatshirt with ribbed cuffs and hem. ₹500 plain, ₹600 with DTF front/back artwork.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Heather Charcoal", "hex": "#3b3d40", "img": "assets/sweatshirt.jpg" },
+      { "name": "Jet Black", "hex": "#1a1a19", "img": "assets/tee-charcoal.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-sweatshirt-normal",
+    "title": "Sweatshirt (Normal 220 GSM)",
+    "category": "sweatshirt",
+    "categoryLabel": "Sweatshirt",
+    "gsm": 220,
+    "gsmLabel": "220 GSM",
+    "gsmBand": "mid",
+    "plainInr": 480,
+    "customInr": 550,
+    "plainOnly": false,
+    "badge": "220 GSM",
+    "badgeTone": "dark",
+    "fit": "All-season French terry crewneck · 220 GSM",
+    "description": "Versatile 220 GSM midweight sweatshirt great for mild evenings and layering. ₹480 plain, ₹550 customized.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Heather Charcoal", "hex": "#3b3d40", "img": "assets/sweatshirt.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-hoodie-premium",
+    "title": "Hoodie (Premium 320 GSM)",
+    "category": "hoodie",
+    "categoryLabel": "Hoodie",
+    "gsm": 320,
+    "gsmLabel": "320 GSM",
+    "gsmBand": "heavy",
+    "plainInr": 750,
+    "customInr": 850,
+    "plainOnly": false,
+    "badge": "320 GSM",
+    "badgeTone": "accent",
+    "fit": "Double-lined hood & kangaroo pocket · 320 GSM",
+    "description": "Ultra-heavy 320 GSM winter fleece hoodie with structured boxy fit. ₹750 without customization, ₹850 DTF customized.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Jet Black", "hex": "#141413", "img": "assets/hoodie.jpg" },
+      { "name": "Heather Charcoal", "hex": "#3b3d40", "img": "assets/sweatshirt.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-hoodie-normal",
+    "title": "Hoodie (Normal 300 GSM)",
+    "category": "hoodie",
+    "categoryLabel": "Hoodie",
+    "gsm": 300,
+    "gsmLabel": "300 GSM",
+    "gsmBand": "heavy",
+    "plainInr": 650,
+    "customInr": 750,
+    "plainOnly": false,
+    "badge": "300 GSM",
+    "badgeTone": "dark",
+    "fit": "Classic fleece pullover hoodie · 300 GSM",
+    "description": "Warm 300 GSM fleece pullover hoodie for daily wear and campus/team drops. ₹650 plain, ₹750 customized.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Jet Black", "hex": "#141413", "img": "assets/hoodie.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-acid-wash",
+    "title": "Oversized Acid Wash (240–250 GSM)",
+    "category": "acid-wash",
+    "categoryLabel": "Oversized Acid Wash",
+    "gsm": 245,
+    "gsmLabel": "240–250 GSM",
+    "gsmBand": "mid",
+    "plainInr": 450,
+    "customInr": 550,
+    "plainOnly": false,
+    "badge": "240–250 GSM",
+    "badgeTone": "accent",
+    "fit": "Vintage enzyme acid wash · Drop-shoulder boxy fit",
+    "description": "Streetwear 240–250 GSM oversized tee treated with a weathered acid-wash finish. ₹450 plain, ₹550 DTF customized.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Slate Acid Charcoal", "hex": "#293545", "img": "assets/tee-graphic.jpg" },
+      { "name": "Washed Charcoal", "hex": "#262729", "img": "assets/tee-charcoal.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-round-neck",
+    "title": "Round Neck Regular Fit (180 GSM)",
+    "category": "round-neck",
+    "categoryLabel": "Round Neck Regular Fit",
+    "gsm": 180,
+    "gsmLabel": "180 GSM",
+    "gsmBand": "light",
+    "plainInr": 300,
+    "customInr": 350,
+    "plainOnly": false,
+    "badge": "180 GSM",
+    "badgeTone": "dark",
+    "fit": "Classic regular crew neck · 180 GSM cotton",
+    "description": "Breathable 180 GSM regular-fit round neck tee—our sharpest value essential. ₹300 without customization, ₹350 customized.",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Burnished Terracotta", "hex": "#c84b31", "img": "assets/tee-terracotta.jpg" },
+      { "name": "Vintage Cream", "hex": "#ebe4d5", "img": "assets/tee-cream.jpg" },
+      { "name": "Muted Sage", "hex": "#7c8b76", "img": "assets/tee-sage.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-shirt-vip-cotton",
+    "title": "VIP Pure Cotton Shirt (160 GSM)",
+    "category": "shirt",
+    "categoryLabel": "Shirts",
+    "gsm": 160,
+    "gsmLabel": "160 GSM",
+    "gsmBand": "light",
+    "plainInr": 550,
+    "customInr": 750,
+    "plainOnly": false,
+    "badge": "160 GSM",
+    "badgeTone": "accent",
+    "fit": "Tailored button-down collar · 100% VIP pure cotton",
+    "description": "Crisp 160 GSM VIP pure cotton formal & smart-casual shirt. ₹550 without customization, ₹750 with custom DTF branding.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Ivory Poplin", "hex": "#f2efe7", "img": "assets/cotton-shirt.jpg" }
+    ]
+  },
+  {
+    "id": "ksg-shirt-polyester",
+    "title": "Polyester Shirt (180 GSM)",
+    "category": "shirt",
+    "categoryLabel": "Shirts",
+    "gsm": 180,
+    "gsmLabel": "180 GSM",
+    "gsmBand": "light",
+    "plainInr": 550,
+    "customInr": 650,
+    "plainOnly": false,
+    "badge": "180 GSM",
+    "badgeTone": "dark",
+    "fit": "Wrinkle-resistant tailored shirt · 180 GSM polyester",
+    "description": "Easy-care 180 GSM wrinkle-resistant polyester shirt designed for corporate teams and daily wear. ₹550 plain, ₹650 customized.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Crisp Studio White", "hex": "#f2efe7", "img": "assets/cotton-shirt.jpg" }
+    ]
+  }
+]

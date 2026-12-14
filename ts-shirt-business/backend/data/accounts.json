@@ -1,0 +1,14 @@
+[
+    {
+        "name":  "Kannan (Admin)",
+        "username":  "kannan",
+        "email":  "kannan@ksgmenswear.com",
+        "address":  "KSG Menswear HQ",
+        "city":  "Chennai",
+        "state":  "TN",
+        "role":  "admin",
+        "passwordSalt":  "YYvFE+fN5EAhpA/Un1CH0A==",
+        "passwordHash":  "W3iwkNoXBSdgY70hl7YX0dNu034gAKIDrpeo1cS+MvQ=",
+        "createdAt":  "2026-12-14T09:20:36.5017606Z"
+    }
+]
